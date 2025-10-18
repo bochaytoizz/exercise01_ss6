@@ -1,0 +1,68 @@
+
+ 
+ .tieude{   
+    background: #0078d4;
+    color: white;
+    position: relative;
+     width: 100%;
+     height: 110px;
+}
+.tieude .conten{
+    display: inline-block;
+    position: absolute;
+    bottom: 32px;
+    left: 40%
+
+    
+}
+.tieude .p1{
+    position: absolute;
+    bottom: 22px;
+    left: 42%;
+}
+.tieude .p2{
+    position: absolute;
+    bottom: 22px;
+    left: 48%;
+}
+.tieude .p3{
+    position: absolute;
+    bottom: 22px;
+    left: 55%;
+}
+.tieude-2{
+    position: relative;
+    width: 100%;
+    height: 150px;
+}
+.tieude-2 .img{
+    width: 110px;
+    height: 110px;
+     border: 2px solid rgb(63, 63, 154);
+    border-radius: 50%;
+    position: absolute;
+    left: 30%;
+    top: 10px;
+   }
+   .tieude-2 .img2{
+    position: absolute;
+    left: 42%;
+    top: 30px;
+   }
+   
+
+
+.tieude3{
+    width:100%;
+    height: 50px;
+    background: rgb(242, 242, 242);
+    position: relative;
+}
+.tieude3 .p1{
+   
+    padding:15px;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items:center;  */
+    text-align: center;
+}
